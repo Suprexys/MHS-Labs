@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MHS LABS · Product Lab</title>
+<meta name="description" content="MHS LABS é um laboratório de produtos digitais. Construímos dashboards, plataformas de dados e experimentos com IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo"><img src="assets/logo/mhs-lab-logo.png" alt="MHS LABS" class="logo-img"></a>
+    <div class="nav-links">
+      <a href="#produtos">Produtos</a>
+      <a href="#laboratorio">Laboratório</a>
+      <a href="#sobre">Sobre</a>
+      <a href="manifesto.html" class="nav-cta">Manifesto</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="eyebrow fade-up">PRODUCT LAB</p>
+      <h1 class="hero-title fade-up" style="--d:0.05s">
+        Construindo produtos<br>
+        que <span class="text-accent">resolvem</span><br>
+        problemas reais.
+      </h1>
+      <p class="hero-sub fade-up" style="--d:0.15s">
+        A MHS LABS é um laboratório onde ideias se tornam dashboards,
+        plataformas de dados e experimentos com inteligência artificial.
+      </p>
+      <div class="hero-actions fade-up" style="--d:0.25s">
+        <a href="#produtos" class="btn btn-primary">Ver produtos</a>
+        <a href="#sobre" class="btn btn-ghost">Conhecer o laboratório</a>
+      </div>
+    </div>
+
+    <div class="hero-mockup fade-up" style="--d:0.3s">
+      <div class="mockup-window">
+        <div class="mockup-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        </div>
+        <div class="mockup-body">
+          <div class="mockup-sidebar">
+            <div class="m-logo"></div>
+            <div class="m-item active"></div>
+            <div class="m-item"></div>
+            <div class="m-item"></div>
+            <div class="m-item"></div>
+          </div>
+          <div class="mockup-main">
+            <div class="m-row">
+              <div class="m-kpi"><span class="m-kpi-label"></span><span class="m-kpi-value"></span></div>
+              <div class="m-kpi"><span class="m-kpi-label"></span><span class="m-kpi-value"></span></div>
+              <div class="m-kpi"><span class="m-kpi-label"></span><span class="m-kpi-value"></span></div>
+            </div>
+            <div class="m-chart">
+              <svg viewBox="0 0 400 120" preserveAspectRatio="none">
+                <polyline class="m-chart-line" points="0,90 40,70 80,80 120,40 160,55 200,30 240,45 280,20 320,35 360,10 400,25"/>
+                <polygon class="m-chart-fill" points="0,90 40,70 80,80 120,40 160,55 200,30 240,45 280,20 320,35 360,10 400,25 400,120 0,120"/>
+              </svg>
+            </div>
+            <div class="m-row m-row-cards">
+              <div class="m-card"></div>
+              <div class="m-card"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mockup-float card-1">↑ 24%</div>
+      <div class="mockup-float card-2">●  Live</div>
+    </div>
+
+    <div class="scroll-hint fade-up" style="--d:0.4s">
+      <span>role para explorar</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MANIFESTO STRIP -->
+  <section class="manifesto">
+    <p class="manifesto-text reveal-text">
+      Não somos uma agência. Não somos uma software house.
+      <span class="text-accent">Somos um Product Lab.</span>
+      Um lugar onde produtos nascem.
+    </p>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section class="produtos" id="produtos">
+    <div class="section-head">
+      <p class="eyebrow fade-up">PRODUTOS</p>
+      <h2 class="section-title fade-up">Da ideia ao produto.</h2>
+    </div>
+
+    <!-- NORTE -->
+    <article class="product fade-up">
+      <div class="product-info">
+        <span class="product-tag">01 · Plataforma de Dados</span>
+        <h3 class="product-name">NORTE</h3>
+        <p class="product-pitch">Transformando dados em direção.</p>
+
+        <div class="product-block">
+          <h4>Problema</h4>
+          <p>PMEs tomam decisões no escuro. Dados de marketing, vendas e financeiro vivem espalhados em planilhas que ninguém olha a tempo.</p>
+        </div>
+        <div class="product-block">
+          <h4>Solução</h4>
+          <p>Uma central executiva que cruza funil, campanhas e finanças num único painel, com insights gerados por IA.</p>
+        </div>
+        <div class="product-block">
+          <h4>Diferenciais</h4>
+          <ul>
+            <li>Funil de vendas em tempo real</li>
+            <li>Insights automáticos com IA</li>
+            <li>Setup em minutos, sem fricção</li>
+          </ul>
+        </div>
+
+        <div class="product-tech">
+          <span>Next.js 15</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Tailwind</span>
+        </div>
+
+        <div class="product-results">
+          <div><strong>+40%</strong><span>clareza na tomada de decisão</span></div>
+          <div><strong>-3h</strong><span>de planilhas por semana</span></div>
+        </div>
+
+        <div class="product-cta">
+          <a href="mailto:marcoshs007@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20NORTE" class="btn btn-primary">Solicitar demonstração da NORTE</a>
+        </div>
+      </div>
+
+      <div class="product-visual norte-visual">
+        <div class="pv-window">
+          <div class="pv-bar"><span></span><span></span><span></span></div>
+          <div class="pv-body">
+            <div class="pv-kpi-row">
+              <div class="pv-kpi"></div><div class="pv-kpi"></div><div class="pv-kpi"></div>
+            </div>
+            <div class="pv-chart"></div>
+            <div class="pv-table">
+              <div></div><div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- DASHBOARDS -->
+    <article class="product product-reverse fade-up">
+      <div class="product-info">
+        <span class="product-tag">02 · Dashboards Sob Medida</span>
+        <h3 class="product-name">DASHBOARDS</h3>
+        <p class="product-pitch">Painéis que se adaptam ao seu negócio, não o contrário.</p>
+
+        <div class="product-block">
+          <h4>Problema</h4>
+          <p>A maioria dos dashboards corporativos é genérica, trava no desktop e mostra métrica que ninguém pediu pra ver.</p>
+        </div>
+        <div class="product-block">
+          <h4>Solução</h4>
+          <p>Dashboards dinâmicos, desenhados pro seu fluxo de decisão e responsivos em qualquer tela, do desktop ao celular do gestor no meio da reunião.</p>
+        </div>
+        <div class="product-block">
+          <h4>Diferenciais</h4>
+          <ul>
+            <li>Layout pensado pro seu processo, não um template genérico</li>
+            <li>Totalmente responsivo, do desktop ao mobile</li>
+            <li>Dados ao vivo, sem planilha exportada toda semana</li>
+          </ul>
+        </div>
+
+        <div class="product-tech">
+          <span>Next.js</span><span>TypeScript</span><span>Recharts</span><span>Tailwind</span><span>PostgreSQL</span>
+        </div>
+
+        <div class="product-results">
+          <div><strong>100%</strong><span>responsivo em qualquer tela</span></div>
+          <div><strong>0</strong><span>planilhas exportadas na mão</span></div>
+        </div>
+
+        <div class="product-cta">
+          <a href="mailto:marcoshs007@gmail.com?subject=Quero%20um%20dashboard%20personalizado" class="btn btn-primary">Solicitar um dashboard personalizado</a>
+        </div>
+      </div>
+
+      <div class="product-visual dash-visual">
+        <div class="dash-frame">
+          <div class="pv-bar"><span></span><span></span><span></span></div>
+          <div class="dash-frame-body">
+            <div class="pv-kpi-row">
+              <div class="pv-kpi"></div><div class="pv-kpi"></div><div class="pv-kpi"></div>
+            </div>
+            <div class="pv-chart"></div>
+          </div>
+        </div>
+        <div class="dash-frame-mobile">
+          <div class="dfm-notch"></div>
+          <div class="dfm-body">
+            <div class="dfm-kpi"></div>
+            <div class="dfm-chart"></div>
+            <div class="dfm-bar"></div>
+            <div class="dfm-bar short"></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ASCEND -->
+    <article class="product fade-up">
+      <div class="product-info">
+        <span class="product-tag">03 · Treinamento Corporativo Gamificado</span>
+        <h3 class="product-name">ASCEND</h3>
+        <p class="product-pitch">Já pensou na sua equipe aprendendo de um jeito divertido?</p>
+
+        <div class="product-block">
+          <h4>Problema</h4>
+          <p>Treinamento corporativo de idioma e dados tem taxa de conclusão baixíssima. Ninguém termina o curso e o conteúdo não cola.</p>
+        </div>
+        <div class="product-block">
+          <h4>Solução</h4>
+          <p>Um jogo corporativo multiplayer, com motor próprio em tempo real, onde times sobem de nível aprendendo inglês, espanhol, Excel e criação de BI na prática.</p>
+        </div>
+        <div class="product-block">
+          <h4>Diferenciais</h4>
+          <ul>
+            <li>Motor multiplayer em tempo real, testado e validado em jogo real</li>
+            <li>Desafios práticos de Excel e BI, nada de apostila</li>
+            <li>Ranking entre equipes pra gerar engajamento de verdade</li>
+          </ul>
+        </div>
+
+        <div class="product-tech">
+          <span>Next.js</span><span>Socket.IO</span><span>PostgreSQL</span><span>Prisma</span><span>Framer Motion</span>
+        </div>
+
+        <div class="product-cta product-cta-playful">
+          <p>Treinamento corporativo não precisa ser chato pra funcionar.</p>
+          <a href="mailto:marcoshs007@gmail.com?subject=Quero%20saber%20mais%20sobre%20o%20ASCEND" class="btn btn-primary">Quero saber como funciona</a>
+        </div>
+      </div>
+
+      <div class="product-visual ascend-visual">
+        <div class="asc-window">
+          <div class="asc-header">
+            <span class="asc-level">NÍVEL 12</span>
+            <div class="asc-xp"><div class="asc-xp-fill"></div></div>
+          </div>
+          <div class="asc-skills">
+            <span>EN</span><span>ES</span><span>XLS</span><span>BI</span>
+          </div>
+          <div class="asc-board">
+            <div class="asc-row"><span class="asc-avatar"></span><span class="asc-name"></span><span class="asc-score">980</span></div>
+            <div class="asc-row asc-row-top"><span class="asc-avatar"></span><span class="asc-name"></span><span class="asc-score">1240</span></div>
+            <div class="asc-row"><span class="asc-avatar"></span><span class="asc-name"></span><span class="asc-score">860</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- TEASERS -->
+    <div class="product-teasers fade-up">
+      <div class="teaser-card">
+        <span class="teaser-icon">▦</span>
+        <h4>Analytics para Produtos Financeiros</h4>
+        <p>Métricas que conectam risco, receita e comportamento em fintechs.</p>
+      </div>
+      <div class="teaser-card">
+        <span class="teaser-icon">⟡</span>
+        <h4>CRM & Growth</h4>
+        <p>Funis que se ajustam ao comportamento real do cliente, não ao ideal.</p>
+      </div>
+      <div class="teaser-card">
+        <span class="teaser-icon">◎</span>
+        <h4>Automações & Integrações</h4>
+        <p>Processos manuais que somem do dia a dia do seu time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LABORATÓRIO -->
+  <section class="laboratorio" id="laboratorio">
+    <div class="section-head">
+      <p class="eyebrow fade-up">LABORATÓRIO</p>
+      <h2 class="section-title fade-up">Onde testamos o que ainda não existe.</h2>
+      <p class="section-sub fade-up">Dados são apenas o começo. Aqui exploramos ideias antes delas se tornarem produtos.</p>
+    </div>
+
+    <div class="lab-grid fade-up">
+      <div class="lab-card">
+        <span class="lab-emoji">🧪</span>
+        <h4>NORTE IA</h4>
+        <p>Um copiloto que lê seus dados e sugere a próxima decisão.</p>
+        <span class="lab-status">em experimento</span>
+      </div>
+      <div class="lab-card">
+        <span class="lab-emoji">🧪</span>
+        <h4>Dashboard de Rentabilidade</h4>
+        <p>Visualização de margem em tempo real, célula por célula do negócio.</p>
+        <span class="lab-status">em experimento</span>
+      </div>
+      <div class="lab-card">
+        <span class="lab-emoji">🧪</span>
+        <h4>Product Discovery</h4>
+        <p>Framework próprio para validar ideias antes de escrever a primeira linha de código.</p>
+        <span class="lab-status">ativo</span>
+      </div>
+      <div class="lab-card">
+        <span class="lab-emoji">🧪</span>
+        <h4>Simulador Financeiro</h4>
+        <p>Projeções de cenário para decisões de caixa em PMEs.</p>
+        <span class="lab-status">em experimento</span>
+      </div>
+      <div class="lab-card">
+        <span class="lab-emoji">🧪</span>
+        <h4>CRM Analytics</h4>
+        <p>Funis que aprendem com cada lead que entra e sai.</p>
+        <span class="lab-status">protótipo</span>
+      </div>
+      <div class="lab-card">
+        <span class="lab-emoji">🧪</span>
+        <h4>Nexus Driver</h4>
+        <p>O motor multiplayer em tempo real que testamos primeiro num MMORPG, e hoje virou a base do ASCEND.</p>
+        <span class="lab-status">arquivado</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO PENSAMOS -->
+  <section class="filosofia" id="filosofia">
+    <div class="section-head">
+      <p class="eyebrow fade-up">FILOSOFIA</p>
+      <h2 class="section-title fade-up">Como pensamos.</h2>
+    </div>
+
+    <div class="filosofia-grid fade-up">
+      <div class="filosofia-card">
+        <span class="filosofia-index">01</span>
+        <h4>Produto</h4>
+        <p>Grandes produtos começam entendendo pessoas. Não requisitos.</p>
+      </div>
+      <div class="filosofia-card">
+        <span class="filosofia-index">02</span>
+        <h4>Dados</h4>
+        <p>Números não servem para impressionar. Servem para decidir.</p>
+      </div>
+      <div class="filosofia-card">
+        <span class="filosofia-index">03</span>
+        <h4>Experimentação</h4>
+        <p>Nem toda ideia vira produto. Mas toda boa ideia merece um protótipo.</p>
+      </div>
+      <div class="filosofia-card">
+        <span class="filosofia-index">04</span>
+        <h4>Execução</h4>
+        <p>Boas ideias só têm valor quando chegam às mãos das pessoas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="sobre-inner">
+      <p class="eyebrow fade-up">SOBRE</p>
+      <h2 class="section-title fade-up">Uma inquietação que virou laboratório.</h2>
+
+      <div class="sobre-text fade-up">
+        <p>Antes de existir a MHS LABS, existia só uma pergunta chata que não me deixava em paz: <em>"por que isso precisa ser tão complicado?"</em></p>
+        <p>Essa pergunta apareceu primeiro no marketing digital, quando eu configurava campanha no Google Ads e via dinheiro queimando por falta de visibilidade. Apareceu de novo quando comecei a analisar dados de verdade: métrica pra todo lado, decisão nenhuma. E ficou ainda mais forte quando entrei de cabeça em produto, fintech e CRM. Tanta ferramenta, tanto dashboard bonito, e mesmo assim a gente continuava decidindo no escuro.</p>
+        <p>Em algum momento eu entendi: o problema nunca foi falta de dado. Era falta de tradução. Toda empresa acumula planilha, relatório e dashboard esquecido, e mesmo assim segue no escuro, porque ninguém transformou aquilo em direção.</p>
+        <p>Foi daí que nasceu a MHS LABS. Não criei pra vender consultoria. Criei pra construir os produtos que essa pergunta sempre pediu.</p>
+        <p>E todo experimento aqui começa do mesmo jeito, com a mesma pergunta na cabeça: <span class="text-accent">"será que existe uma forma melhor de fazer isso?"</span> Foi assim que a NORTE nasceu. E é assim que nasce tudo o que vem depois.</p>
+      </div>
+
+      <div class="timeline fade-up">
+        <div class="timeline-item">
+          <span class="timeline-year">fase 1</span>
+          <span class="timeline-dot"></span>
+          <h4>Marketing</h4>
+          <p>Comecei aqui. Aprendi que atenção custa caro e que ninguém perdoa um anúncio mal pensado.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">fase 2</span>
+          <span class="timeline-dot"></span>
+          <h4>Google Ads</h4>
+          <p>Passei a olhar número como sinal, não como relatório pra mostrar pra alguém.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">fase 3</span>
+          <span class="timeline-dot"></span>
+          <h4>Análise de Dados</h4>
+          <p>Entendi na prática que dado sem decisão é só ruído bonito numa planilha.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">fase 4</span>
+          <span class="timeline-dot"></span>
+          <h4>Produto</h4>
+          <p>Descobri que o problema certo vale muito mais que a solução elegante demais.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">fase 5</span>
+          <span class="timeline-dot"></span>
+          <h4>Fintech & CRM</h4>
+          <p>Vi de perto como complexidade mata até a melhor das intenções.</p>
+        </div>
+        <div class="timeline-item timeline-current">
+          <span class="timeline-year">agora</span>
+          <span class="timeline-dot"></span>
+          <h4>MHS LABS</h4>
+          <p>Juntei tudo isso e resolvi começar a construir de verdade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTINUAÇÃO -->
+  <section class="contato" id="continuar">
+    <div class="contato-inner fade-up">
+      <h2 class="section-title">Ainda estamos construindo.</h2>
+      <p class="section-sub">O próximo experimento já está em andamento.</p>
+      <a href="manifesto.html" class="btn btn-primary btn-lg">Ler o manifesto</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#top" class="logo"><img src="assets/logo/mhs-lab-logo.png" alt="MHS LABS" class="logo-img"></a>
+    <p>© 2026 MHS LABS. Construído com curiosidade, por um curioso.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
